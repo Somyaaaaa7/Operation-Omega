@@ -1,0 +1,6 @@
+2026-11-25 02:11:09 [WARN] PHISHING_ATTACHMENT opened=Invoice_MedEquip_2026.docm host=RECEPTION-PC-04
+2026-11-25 02:12:44 [ALERT] POWERSHELL_EXEC encoded_payload parent=WINWORD.EXE c2_ip=193.142.146.35
+2026-11-25 02:19:30 [ALERT] LATERAL_MOVEMENT SMB_Exploit src=10.20.4.18 dst=10.20.1.10 (EHR-DB-PROD)
+2026-11-25 02:24:15 [CRITICAL] SHADOW_COPY_DELETED cmd="vssadmin delete shadows /all /quiet"
+2026-11-25 02:28:50 [CRITICAL] MASS_ENCRYPTION process=svchost_upd.exe dir=/hospital/ehr_records/ rate=1420_files_min
+2026-11-25 02:35:12 [ALERT] DATA_EXFILTRATION proto=SFTP dst_ip=185.234.219.44 volume=18.4GB

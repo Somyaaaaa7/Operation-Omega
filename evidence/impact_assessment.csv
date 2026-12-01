@@ -1,0 +1,5 @@
+system_id,department,ip_address,files_encrypted,backup_status,operational_impact
+EHR-DB-PROD,Central Patient Records,10.20.1.10,48210,SHADOW_WIPED,CRITICAL_OFFLINE
+PACS-IMG-02,Radiology & MRI Scans,10.20.1.15,19450,IMMUTABLE_SAFE,DEGRADED_MANUAL
+ICU-MON-GW,Intensive Care Telemetry,10.20.3.22,1120,AIRGAPPED_CLEAN,FAILOVER_ACTIVE
+BILLING-SRV,Insurance & Pharmacy,10.20.2.08,15890,SHADOW_WIPED,SUSPENDED
